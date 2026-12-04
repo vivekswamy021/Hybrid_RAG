@@ -31,8 +31,8 @@ if not groq_api_key or not supabase_url or not supabase_key:
 # -------------------------------
 try:
     llm = ChatGroq(
-        model_name="openai/gpt-oss-120b"         #---------"llama-3.3-70b-versatile"------------
-        groq_api_key=groq_api_key,
+        model_name="openai/gpt-oss-120b"         #---------llama-3.3-70b-versatile------------
+        groq_api_key=openai_api_key,
         temperature=0.2,
         streaming=True
     )
