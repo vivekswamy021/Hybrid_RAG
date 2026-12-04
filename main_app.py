@@ -180,11 +180,11 @@ with st.sidebar:
                         vectors = embeddings.embed_documents(texts)
                         chunk_ids = [str(uuid.uuid4()) for _ in range(len(splits))]
 
-                        vector_store.add_embeddings(
+                        vector_store.add_texts(
                             texts=texts,
-                            embeddings=vectors,
                             metadatas=metadatas,
                             ids=chunk_ids,
+                            embeddings=vectors,
                         )
 
                         st.session_state.processed_files.add(uploaded_file.name)
